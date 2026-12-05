@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feedback form on the website
+    url: https://screentimehistory.com/#feedback
+    about: Rather not use GitHub? Send it from the website; it reaches the same place.
+  - name: Privacy
+    url: https://screentimehistory.com/privacy.html
+    about: What the app keeps and where.

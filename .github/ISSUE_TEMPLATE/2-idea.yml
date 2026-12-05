@@ -1,0 +1,19 @@
+name: An idea
+description: Something the app should do or show.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What you'd use it for helps more than how it should look.
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: For which app?
+      options:
+        - Mac
+        - iPhone
+        - Both

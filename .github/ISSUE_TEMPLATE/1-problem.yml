@@ -1,0 +1,42 @@
+name: Something isn't working
+description: A wrong number, a crash, a screen that doesn't look right.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: The steps that lead to it, if you know them.
+      placeholder: "1. Open the app\n2. Choose Month\n3. ..."
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - Mac
+        - iPhone
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: On the Mac, ⋯ → About Screen Time History.
+      placeholder: "1.0.28"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS or iOS version, and the device
+      placeholder: "macOS 26.4.1, MacBook Air M3"
+    validations:
+      required: true
