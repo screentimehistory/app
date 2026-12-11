@@ -18,6 +18,8 @@
 - Pickups, time of day and export.
 - No account. Your history stays with you, backed up to your own iCloud.
 
+Your iPhone's Screen Time is kept too, when Screen Time > Share Across Devices is on on both the iPhone and the Mac. More at [screentimehistory.com](https://screentimehistory.com/?ref=gh-app-readme).
+
 macOS 14 or later. The Mac app updates itself. iPhone app: coming soon.
 
 ## Downloads
