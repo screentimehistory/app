@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Screen Time History</title>
+    <link>https://screentimehistory.com/appcast.xml</link>
+    <item>
+      <title>1.0.30</title>
+      <pubDate>Thu, 10 Dec 2026 15:54:07 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/screentimehistory/app/releases/download/v1.0.30/ScreenTimeHistory-1.0.30.dmg" type="application/octet-stream" sparkle:edSignature="LaOvmkhTV3HzWvgQ8LiFfRv7egxMHIBSpuY4zk0wA2ZrpqQCSwYR8GoOELfcfANXD75KvOgrlRMqqcUXDwKcBg==" length="15716940" />
+    </item>
+  </channel>
+</rss>
