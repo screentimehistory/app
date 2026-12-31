@@ -4,12 +4,12 @@
     <title>Screen Time History</title>
     <link>https://screentimehistory.com/appcast.xml</link>
     <item>
-      <title>1.0.30</title>
-      <pubDate>Thu, 10 Dec 2026 15:54:07 +0000</pubDate>
-      <sparkle:version>31</sparkle:version>
-      <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
+      <title>1.0.31</title>
+      <pubDate>Thu, 31 Dec 2026 13:18:35 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/screentimehistory/app/releases/download/v1.0.30/ScreenTimeHistory-1.0.30.dmg" type="application/octet-stream" sparkle:edSignature="LaOvmkhTV3HzWvgQ8LiFfRv7egxMHIBSpuY4zk0wA2ZrpqQCSwYR8GoOELfcfANXD75KvOgrlRMqqcUXDwKcBg==" length="15716940" />
+      <enclosure url="https://github.com/screentimehistory/app/releases/download/v1.0.31/ScreenTimeHistory-1.0.31.dmg" type="application/octet-stream" sparkle:edSignature="FFJ5PCoULluf2oP2VFVxd71mVec4aGvYT6S3a+ccoHfgjg2XrKXyP8oWL8EAe0pgo43tE/965wRMoYEpOVErCA==" length="17097177" />
     </item>
   </channel>
 </rss>
